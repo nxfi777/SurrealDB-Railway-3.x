@@ -22,6 +22,7 @@
 - Focus on internal routing
 - Use [Surrealist](https://surrealdb.com/surrealist)
 - Use a Cloudflare proxy domain for public routing (HTTPS)
+- Read their [Documentation](https://surrealdb.com/docs)
 
 ---
 
